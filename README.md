@@ -9,6 +9,7 @@
 
 Estudante de tecnologia em Mirassol/SP, aprendendo programação e usando ferramentas de IA nos estudos.
 Busco minha primeira oportunidade como **Jovem Aprendiz** na área de tecnologia.
+🌐 Meu portfólio: https://ht-xp57.github.io/portifolio/
 
 <br/>
 
